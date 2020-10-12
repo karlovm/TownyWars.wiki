@@ -3,8 +3,11 @@ Here you can find documentation on how to use Town wars with other plugins.
 # Events
 ### You can listen to multiple events
 1.2.0+:
-* WarDeclareEvent (Cancellable)
-* WarEndEvent (Cancellable)
+* WarDeclareEvent (Cancellable, Attacker and victim towns)
+* WarEndEvent (Cancellable, War)
+1.5.0+:
+* WarJoinEvent (Cancellable, War, New town and isASide)
+* NeutralityChangeEvent (Cancellable, town, is neutral)
 
 # Methods
 
